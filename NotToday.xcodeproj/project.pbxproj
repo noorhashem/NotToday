@@ -1,0 +1,497 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01460F9BAA1A9D8029703EC4 /* ProgressBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1031E7D2D1062D3372EAE0A6 /* ProgressBarView.swift */; };
+		08035674B81765674CFCA4C6 /* CalendarGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8774C13AFF0B597DAB6B072B /* CalendarGridView.swift */; };
+		0A20D81987BD29492F29BEDD /* ICloudBackupServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 082ECF40479A49F7EF91E647 /* ICloudBackupServiceTests.swift */; };
+		186B21A2CBCE4845EE792325 /* ThemeTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E2BA5107B62A98FB106F45 /* ThemeTypography.swift */; };
+		1EE6FFDCAA37ED1DDC5E0026 /* PixelSparkleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C4D628028756E97827CB1C6 /* PixelSparkleView.swift */; };
+		2BDD4A04A79F02264219C487 /* PhotoStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A8C566C77BF44172973F68F /* PhotoStorageService.swift */; };
+		2D8EEC02FD3E722AE034A481 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B062C124145364D48A91B53B /* SplashView.swift */; };
+		2FF1809BAA33A054984E5F78 /* PixelPartyPopperView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A88EE389DFDF94F9D4F8C896 /* PixelPartyPopperView.swift */; };
+		32134811B8D124C34325DE2A /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82ACEF92097B7C4A575BC41E /* MainTabView.swift */; };
+		4AF84F9C54774640ACB29CBE /* PixelBitmapTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D6EE9A0CD1D44BC7343F8EB /* PixelBitmapTextView.swift */; };
+		4D089B680C591B9E62913092 /* SavingsGoalLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD7D5CACEADB68219EE3FFE5 /* SavingsGoalLogicTests.swift */; };
+		545D7CC84AEC4664F9CD2CA5 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B0A59061369680BB60864A1 /* HapticManager.swift */; };
+		558FD136CE392DAEAE5D2EBE /* SavingsCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 321587493BC1E60431450E94 /* SavingsCalendarView.swift */; };
+		58729105482C385BB1995641 /* PixelConfettiCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 896AC6D6BA9892C43127E736 /* PixelConfettiCanvas.swift */; };
+		59EDCE191BDCF4751239BAF8 /* ExchangeRateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07031C1BB0AF0EC84435E785 /* ExchangeRateService.swift */; };
+		6CCDA97744AE3EA2EEC72CEE /* Currency.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E1D8AABABE0EF111CD16F4 /* Currency.swift */; };
+		6DE35C37331E143B6EA29017 /* NotTodayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89A03A308403900611B8B5C /* NotTodayApp.swift */; };
+		75A654B14B8530C51D231D14 /* GoalCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60787AD579139FEFC71D408 /* GoalCardView.swift */; };
+		89F81ABB76F300DD1696D02F /* ExchangeRateServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53C85F5E7CEB4017CE9BF04C /* ExchangeRateServiceTests.swift */; };
+		8CBF857E522806689B2D5799 /* AddGoalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E3A169729CC2EF1FC3EC2F7 /* AddGoalView.swift */; };
+		9936B137E12B843AC28F2B52 /* PixelPiggyBankView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99DDED6931C9DE3596BA6C81 /* PixelPiggyBankView.swift */; };
+		A195470FEB3B38EFEE59DF41 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6561ACB4C955FE22F433C3D8 /* AppState.swift */; };
+		A35ABD933F8EC393485E537C /* ThemeComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48748FAE806552189C2B7C56 /* ThemeComponents.swift */; };
+		AC5D48A12F4BEEEA4DBD28D2 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD96B17C046A2415D3308A38 /* HomeView.swift */; };
+		AC9CE328701C93F1D4FC198B /* CalendarAggregationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA24217711A1A30ED910DA6E /* CalendarAggregationTests.swift */; };
+		ACA0E655918368FB9264E730 /* PiggyToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D667E6E644413CD5A5D9C65 /* PiggyToastView.swift */; };
+		BA8645314624D15859D0B612 /* PixelCoinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D373A691F6C28F5FE7E065BE /* PixelCoinView.swift */; };
+		BEC9DBBE81191CCD0558DDA5 /* SavingsGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0405F8D932E6CD00A50D5A37 /* SavingsGoal.swift */; };
+		C1CB50CEC3E5DE0FA7E22014 /* GoalReachedOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10FC853F7C27F45682B9EB2C /* GoalReachedOverlay.swift */; };
+		CD97020DCAE823A4EC82E434 /* CalendarRecapCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE83732E2302C3954563A6AB /* CalendarRecapCard.swift */; };
+		D95C2E0E44ACA4D25BC59246 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4BBB33E2E51FAD6570CF4B94 /* Assets.xcassets */; };
+		DD0EE6DD518E27CF7FE6DAFD /* ThemeColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEAC90F9C1E96E6369E62BEB /* ThemeColors.swift */; };
+		DD96B323E77C0760AF7A91A9 /* DepositLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99B8A1CE852B9945F2E75DB8 /* DepositLog.swift */; };
+		E5F40FCBCC0278256B30506F /* ICloudBackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E00422AFDEC1D2BDC2D9143 /* ICloudBackupService.swift */; };
+		EECE691688704F8F734CD5D1 /* SpeedDialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B5DC16D3E4382A3FFD37313 /* SpeedDialView.swift */; };
+		F0A8040AB3E3E60AFF26B8A5 /* PixelShopAisleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FAB4E2F034B008ED9BADBA5 /* PixelShopAisleView.swift */; };
+		F33C92B94B822EFABDD024C5 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32EBF0706AAAD278565671B5 /* SettingsView.swift */; };
+		FB346D2C3AF66514C256587F /* CustomAmountOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31A138FA33B45EA64430AE9F /* CustomAmountOverlay.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		364C2D70632A1014E8BEC177 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4C31DDEFF07741C6A8DCBA1B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6156D4D5AA692D0E2D6098F7;
+			remoteInfo = NotToday;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0389740E8E71265A07D0970D /* NotToday.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NotToday.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0405F8D932E6CD00A50D5A37 /* SavingsGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SavingsGoal.swift; path = NotToday/Models/SavingsGoal.swift; sourceTree = "<group>"; };
+		07031C1BB0AF0EC84435E785 /* ExchangeRateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExchangeRateService.swift; path = NotToday/Services/ExchangeRateService.swift; sourceTree = "<group>"; };
+		082ECF40479A49F7EF91E647 /* ICloudBackupServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ICloudBackupServiceTests.swift; path = NotTodayTests/ICloudBackupServiceTests.swift; sourceTree = "<group>"; };
+		1031E7D2D1062D3372EAE0A6 /* ProgressBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProgressBarView.swift; path = NotToday/Features/Home/ProgressBarView.swift; sourceTree = "<group>"; };
+		10FC853F7C27F45682B9EB2C /* GoalReachedOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GoalReachedOverlay.swift; path = NotToday/Features/Home/GoalReachedOverlay.swift; sourceTree = "<group>"; };
+		1C4D628028756E97827CB1C6 /* PixelSparkleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PixelSparkleView.swift; path = NotToday/DesignSystem/PixelArt/PixelSparkleView.swift; sourceTree = "<group>"; };
+		1D667E6E644413CD5A5D9C65 /* PiggyToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PiggyToastView.swift; path = NotToday/Features/Home/PiggyToastView.swift; sourceTree = "<group>"; };
+		2E3A169729CC2EF1FC3EC2F7 /* AddGoalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AddGoalView.swift; path = NotToday/Features/AddGoal/AddGoalView.swift; sourceTree = "<group>"; };
+		31A138FA33B45EA64430AE9F /* CustomAmountOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CustomAmountOverlay.swift; path = NotToday/Features/Home/CustomAmountOverlay.swift; sourceTree = "<group>"; };
+		321587493BC1E60431450E94 /* SavingsCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SavingsCalendarView.swift; path = NotToday/Features/Calendar/SavingsCalendarView.swift; sourceTree = "<group>"; };
+		32EBF0706AAAD278565671B5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = NotToday/Features/Settings/SettingsView.swift; sourceTree = "<group>"; };
+		3A8C566C77BF44172973F68F /* PhotoStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoStorageService.swift; path = NotToday/Services/PhotoStorageService.swift; sourceTree = "<group>"; };
+		48748FAE806552189C2B7C56 /* ThemeComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ThemeComponents.swift; path = NotToday/DesignSystem/ThemeComponents.swift; sourceTree = "<group>"; };
+		4B0A59061369680BB60864A1 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HapticManager.swift; path = NotToday/Services/HapticManager.swift; sourceTree = "<group>"; };
+		4B5DC16D3E4382A3FFD37313 /* SpeedDialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SpeedDialView.swift; path = NotToday/Features/Home/SpeedDialView.swift; sourceTree = "<group>"; };
+		4BBB33E2E51FAD6570CF4B94 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = NotToday/Resources/Assets.xcassets; sourceTree = "<group>"; };
+		4E00422AFDEC1D2BDC2D9143 /* ICloudBackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ICloudBackupService.swift; path = NotToday/Services/ICloudBackupService.swift; sourceTree = "<group>"; };
+		53C85F5E7CEB4017CE9BF04C /* ExchangeRateServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExchangeRateServiceTests.swift; path = NotTodayTests/ExchangeRateServiceTests.swift; sourceTree = "<group>"; };
+		5C883A782022B05BFB161708 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = NotToday/Info.plist; sourceTree = "<group>"; };
+		5EC3BF8CFF14A1B470217E5F /* NotToday.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = NotToday.entitlements; path = NotToday/NotToday.entitlements; sourceTree = "<group>"; };
+		5FAB4E2F034B008ED9BADBA5 /* PixelShopAisleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PixelShopAisleView.swift; path = NotToday/DesignSystem/PixelArt/PixelShopAisleView.swift; sourceTree = "<group>"; };
+		6561ACB4C955FE22F433C3D8 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppState.swift; path = NotToday/App/AppState.swift; sourceTree = "<group>"; };
+		74C57328D8A53BF618740BBA /* NotTodayTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NotTodayTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		82ACEF92097B7C4A575BC41E /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MainTabView.swift; path = NotToday/App/MainTabView.swift; sourceTree = "<group>"; };
+		8774C13AFF0B597DAB6B072B /* CalendarGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalendarGridView.swift; path = NotToday/Features/Calendar/CalendarGridView.swift; sourceTree = "<group>"; };
+		896AC6D6BA9892C43127E736 /* PixelConfettiCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PixelConfettiCanvas.swift; path = NotToday/DesignSystem/PixelArt/PixelConfettiCanvas.swift; sourceTree = "<group>"; };
+		8D6EE9A0CD1D44BC7343F8EB /* PixelBitmapTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PixelBitmapTextView.swift; path = NotToday/DesignSystem/PixelArt/PixelBitmapTextView.swift; sourceTree = "<group>"; };
+		99B8A1CE852B9945F2E75DB8 /* DepositLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DepositLog.swift; path = NotToday/Models/DepositLog.swift; sourceTree = "<group>"; };
+		99DDED6931C9DE3596BA6C81 /* PixelPiggyBankView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PixelPiggyBankView.swift; path = NotToday/DesignSystem/PixelArt/PixelPiggyBankView.swift; sourceTree = "<group>"; };
+		A60787AD579139FEFC71D408 /* GoalCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GoalCardView.swift; path = NotToday/Features/Home/GoalCardView.swift; sourceTree = "<group>"; };
+		A88EE389DFDF94F9D4F8C896 /* PixelPartyPopperView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PixelPartyPopperView.swift; path = NotToday/DesignSystem/PixelArt/PixelPartyPopperView.swift; sourceTree = "<group>"; };
+		AD96B17C046A2415D3308A38 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = NotToday/Features/Home/HomeView.swift; sourceTree = "<group>"; };
+		B062C124145364D48A91B53B /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SplashView.swift; path = NotToday/Features/Splash/SplashView.swift; sourceTree = "<group>"; };
+		BD7D5CACEADB68219EE3FFE5 /* SavingsGoalLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SavingsGoalLogicTests.swift; path = NotTodayTests/SavingsGoalLogicTests.swift; sourceTree = "<group>"; };
+		BE83732E2302C3954563A6AB /* CalendarRecapCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalendarRecapCard.swift; path = NotToday/Features/Calendar/CalendarRecapCard.swift; sourceTree = "<group>"; };
+		C5E1D8AABABE0EF111CD16F4 /* Currency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Currency.swift; path = NotToday/Models/Currency.swift; sourceTree = "<group>"; };
+		C89A03A308403900611B8B5C /* NotTodayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NotTodayApp.swift; path = NotToday/App/NotTodayApp.swift; sourceTree = "<group>"; };
+		D373A691F6C28F5FE7E065BE /* PixelCoinView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PixelCoinView.swift; path = NotToday/DesignSystem/PixelArt/PixelCoinView.swift; sourceTree = "<group>"; };
+		DEAC90F9C1E96E6369E62BEB /* ThemeColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ThemeColors.swift; path = NotToday/DesignSystem/ThemeColors.swift; sourceTree = "<group>"; };
+		EA24217711A1A30ED910DA6E /* CalendarAggregationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalendarAggregationTests.swift; path = NotTodayTests/CalendarAggregationTests.swift; sourceTree = "<group>"; };
+		F1E2BA5107B62A98FB106F45 /* ThemeTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ThemeTypography.swift; path = NotToday/DesignSystem/ThemeTypography.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		68418C4290D6279AB1203B6A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA609DAAF3316642770ACE30 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		590ACFD956B4B37F1FB869A1 /* NotTodayTests */ = {
+			isa = PBXGroup;
+			children = (
+				BD7D5CACEADB68219EE3FFE5 /* SavingsGoalLogicTests.swift */,
+				53C85F5E7CEB4017CE9BF04C /* ExchangeRateServiceTests.swift */,
+				EA24217711A1A30ED910DA6E /* CalendarAggregationTests.swift */,
+				082ECF40479A49F7EF91E647 /* ICloudBackupServiceTests.swift */,
+			);
+			name = NotTodayTests;
+			sourceTree = "<group>";
+		};
+		6ED4BFF75497DDAB68DE9D53 /* NotToday */ = {
+			isa = PBXGroup;
+			children = (
+				6561ACB4C955FE22F433C3D8 /* AppState.swift */,
+				82ACEF92097B7C4A575BC41E /* MainTabView.swift */,
+				C89A03A308403900611B8B5C /* NotTodayApp.swift */,
+				DEAC90F9C1E96E6369E62BEB /* ThemeColors.swift */,
+				48748FAE806552189C2B7C56 /* ThemeComponents.swift */,
+				F1E2BA5107B62A98FB106F45 /* ThemeTypography.swift */,
+				8D6EE9A0CD1D44BC7343F8EB /* PixelBitmapTextView.swift */,
+				D373A691F6C28F5FE7E065BE /* PixelCoinView.swift */,
+				896AC6D6BA9892C43127E736 /* PixelConfettiCanvas.swift */,
+				A88EE389DFDF94F9D4F8C896 /* PixelPartyPopperView.swift */,
+				99DDED6931C9DE3596BA6C81 /* PixelPiggyBankView.swift */,
+				5FAB4E2F034B008ED9BADBA5 /* PixelShopAisleView.swift */,
+				1C4D628028756E97827CB1C6 /* PixelSparkleView.swift */,
+				B062C124145364D48A91B53B /* SplashView.swift */,
+				C5E1D8AABABE0EF111CD16F4 /* Currency.swift */,
+				99B8A1CE852B9945F2E75DB8 /* DepositLog.swift */,
+				0405F8D932E6CD00A50D5A37 /* SavingsGoal.swift */,
+				07031C1BB0AF0EC84435E785 /* ExchangeRateService.swift */,
+				4B0A59061369680BB60864A1 /* HapticManager.swift */,
+				4E00422AFDEC1D2BDC2D9143 /* ICloudBackupService.swift */,
+				3A8C566C77BF44172973F68F /* PhotoStorageService.swift */,
+				31A138FA33B45EA64430AE9F /* CustomAmountOverlay.swift */,
+				A60787AD579139FEFC71D408 /* GoalCardView.swift */,
+				10FC853F7C27F45682B9EB2C /* GoalReachedOverlay.swift */,
+				AD96B17C046A2415D3308A38 /* HomeView.swift */,
+				1D667E6E644413CD5A5D9C65 /* PiggyToastView.swift */,
+				1031E7D2D1062D3372EAE0A6 /* ProgressBarView.swift */,
+				4B5DC16D3E4382A3FFD37313 /* SpeedDialView.swift */,
+				2E3A169729CC2EF1FC3EC2F7 /* AddGoalView.swift */,
+				8774C13AFF0B597DAB6B072B /* CalendarGridView.swift */,
+				BE83732E2302C3954563A6AB /* CalendarRecapCard.swift */,
+				321587493BC1E60431450E94 /* SavingsCalendarView.swift */,
+				32EBF0706AAAD278565671B5 /* SettingsView.swift */,
+				4BBB33E2E51FAD6570CF4B94 /* Assets.xcassets */,
+				5C883A782022B05BFB161708 /* Info.plist */,
+				5EC3BF8CFF14A1B470217E5F /* NotToday.entitlements */,
+			);
+			name = NotToday;
+			sourceTree = "<group>";
+		};
+		C4E1BA22244072B6948DC015 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0389740E8E71265A07D0970D /* NotToday.app */,
+				74C57328D8A53BF618740BBA /* NotTodayTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D5DB5904DC9339423E7A24EF = {
+			isa = PBXGroup;
+			children = (
+				6ED4BFF75497DDAB68DE9D53 /* NotToday */,
+				590ACFD956B4B37F1FB869A1 /* NotTodayTests */,
+				C4E1BA22244072B6948DC015 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6156D4D5AA692D0E2D6098F7 /* NotToday */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8D52145B62C04118D6D898F5 /* Build configuration list for PBXNativeTarget "NotToday" */;
+			buildPhases = (
+				AFC7D786EBB68E1470FBDFAD /* Sources */,
+				68418C4290D6279AB1203B6A /* Frameworks */,
+				7357D58569DE7AF2620DA6F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NotToday;
+			productName = NotToday;
+			productReference = 0389740E8E71265A07D0970D /* NotToday.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D0BE844D04BDA2971C022029 /* NotTodayTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF227ADB30C181C1BC5758DC /* Build configuration list for PBXNativeTarget "NotTodayTests" */;
+			buildPhases = (
+				11C76ADD44425DC124FB8DF6 /* Sources */,
+				AA609DAAF3316642770ACE30 /* Frameworks */,
+				300E56538D51B4D3F929B783 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9DEAA8B293E38B1AAFF9B615 /* PBXTargetDependency */,
+			);
+			name = NotTodayTests;
+			productName = NotTodayTests;
+			productReference = 74C57328D8A53BF618740BBA /* NotTodayTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4C31DDEFF07741C6A8DCBA1B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 14106D35A17AD4574F55E1ED /* Build configuration list for PBXProject "NotToday" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D5DB5904DC9339423E7A24EF;
+			productRefGroup = C4E1BA22244072B6948DC015 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6156D4D5AA692D0E2D6098F7 /* NotToday */,
+				D0BE844D04BDA2971C022029 /* NotTodayTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		300E56538D51B4D3F929B783 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7357D58569DE7AF2620DA6F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D95C2E0E44ACA4D25BC59246 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		11C76ADD44425DC124FB8DF6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D089B680C591B9E62913092 /* SavingsGoalLogicTests.swift in Sources */,
+				89F81ABB76F300DD1696D02F /* ExchangeRateServiceTests.swift in Sources */,
+				AC9CE328701C93F1D4FC198B /* CalendarAggregationTests.swift in Sources */,
+				0A20D81987BD29492F29BEDD /* ICloudBackupServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFC7D786EBB68E1470FBDFAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A195470FEB3B38EFEE59DF41 /* AppState.swift in Sources */,
+				32134811B8D124C34325DE2A /* MainTabView.swift in Sources */,
+				6DE35C37331E143B6EA29017 /* NotTodayApp.swift in Sources */,
+				DD0EE6DD518E27CF7FE6DAFD /* ThemeColors.swift in Sources */,
+				A35ABD933F8EC393485E537C /* ThemeComponents.swift in Sources */,
+				186B21A2CBCE4845EE792325 /* ThemeTypography.swift in Sources */,
+				4AF84F9C54774640ACB29CBE /* PixelBitmapTextView.swift in Sources */,
+				BA8645314624D15859D0B612 /* PixelCoinView.swift in Sources */,
+				58729105482C385BB1995641 /* PixelConfettiCanvas.swift in Sources */,
+				2FF1809BAA33A054984E5F78 /* PixelPartyPopperView.swift in Sources */,
+				9936B137E12B843AC28F2B52 /* PixelPiggyBankView.swift in Sources */,
+				F0A8040AB3E3E60AFF26B8A5 /* PixelShopAisleView.swift in Sources */,
+				1EE6FFDCAA37ED1DDC5E0026 /* PixelSparkleView.swift in Sources */,
+				2D8EEC02FD3E722AE034A481 /* SplashView.swift in Sources */,
+				6CCDA97744AE3EA2EEC72CEE /* Currency.swift in Sources */,
+				DD96B323E77C0760AF7A91A9 /* DepositLog.swift in Sources */,
+				BEC9DBBE81191CCD0558DDA5 /* SavingsGoal.swift in Sources */,
+				59EDCE191BDCF4751239BAF8 /* ExchangeRateService.swift in Sources */,
+				545D7CC84AEC4664F9CD2CA5 /* HapticManager.swift in Sources */,
+				E5F40FCBCC0278256B30506F /* ICloudBackupService.swift in Sources */,
+				2BDD4A04A79F02264219C487 /* PhotoStorageService.swift in Sources */,
+				FB346D2C3AF66514C256587F /* CustomAmountOverlay.swift in Sources */,
+				75A654B14B8530C51D231D14 /* GoalCardView.swift in Sources */,
+				C1CB50CEC3E5DE0FA7E22014 /* GoalReachedOverlay.swift in Sources */,
+				AC5D48A12F4BEEEA4DBD28D2 /* HomeView.swift in Sources */,
+				ACA0E655918368FB9264E730 /* PiggyToastView.swift in Sources */,
+				01460F9BAA1A9D8029703EC4 /* ProgressBarView.swift in Sources */,
+				EECE691688704F8F734CD5D1 /* SpeedDialView.swift in Sources */,
+				8CBF857E522806689B2D5799 /* AddGoalView.swift in Sources */,
+				08035674B81765674CFCA4C6 /* CalendarGridView.swift in Sources */,
+				CD97020DCAE823A4EC82E434 /* CalendarRecapCard.swift in Sources */,
+				558FD136CE392DAEAE5D2EBE /* SavingsCalendarView.swift in Sources */,
+				F33C92B94B822EFABDD024C5 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9DEAA8B293E38B1AAFF9B615 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6156D4D5AA692D0E2D6098F7 /* NotToday */;
+			targetProxy = 364C2D70632A1014E8BEC177 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		343C3DA4C2CBCD36A2789842 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = NotToday/NotToday.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NotToday/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Not Today";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nottoday.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		434216359093E46B4F3DED16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nottoday.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NotToday.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NotToday";
+			};
+			name = Debug;
+		};
+		5953C32D0AB8545ACBECC7A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nottoday.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NotToday.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NotToday";
+			};
+			name = Release;
+		};
+		76BCA9EB975B76ACF518E7F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F5E7AF555BF2CF4951F094E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		FE0F73E16A7E5369EE3ECAA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = NotToday/NotToday.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NotToday/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Not Today";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nottoday.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		14106D35A17AD4574F55E1ED /* Build configuration list for PBXProject "NotToday" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5E7AF555BF2CF4951F094E8 /* Debug */,
+				76BCA9EB975B76ACF518E7F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8D52145B62C04118D6D898F5 /* Build configuration list for PBXNativeTarget "NotToday" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE0F73E16A7E5369EE3ECAA4 /* Debug */,
+				343C3DA4C2CBCD36A2789842 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF227ADB30C181C1BC5758DC /* Build configuration list for PBXNativeTarget "NotTodayTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				434216359093E46B4F3DED16 /* Debug */,
+				5953C32D0AB8545ACBECC7A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4C31DDEFF07741C6A8DCBA1B /* Project object */;
+}
