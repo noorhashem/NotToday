@@ -95,7 +95,14 @@ Whenever you talk yourself out of an impulse purchase—a coffee, a gadget, a la
 </table>
 
 ---
+## App Test Run
 
+
+https://github.com/user-attachments/assets/4b508d6d-715c-49c2-9c81-e05fa2acf0d8
+
+
+
+---
 ## Architecture & Tech Stack
 
 - **UI Framework:** SwiftUI (`iOS 17.0+`), Swift 6, `PhotosUI`
