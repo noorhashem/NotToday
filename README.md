@@ -97,7 +97,11 @@ Whenever you talk yourself out of an impulse purchase—a coffee, a gadget, a la
 ---
 ## App Test Run
 
-https://github.com/user-attachments/assets/4b508d6d-715c-49c2-9c81-e05fa2acf0d8
+
+https://github.com/user-attachments/assets/a6cad87a-2dc4-4ef2-87c1-c383d63e9337
+
+
+
 ---
 ## Architecture & Tech Stack
 
