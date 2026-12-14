@@ -18,6 +18,10 @@
 
 Whenever you talk yourself out of an impulse purchase—a coffee, a gadget, a late-night online order—**Not Today** gives you a satisfying, immediate ritual to log the money you *didn't* spend toward a meaningful personal goal. Each deposit rewards you with tactile animations, haptics, pixel-art coin progression, and a visual emoji trail on your monthly calendar.
 
+### Planned Features (To-Dos)
+- **Piggy Bank Gamification:** Evolving the pixel-art piggy bank character (reactions, levels, and visual upgrades) to reflect your ongoing progress across your savings goals.
+- **Bank API & Pocket Integration:** Connecting savings goals to bank APIs so goal progress can be tracked automatically when linked to dedicated bank pockets or vaults.
+
 ---
 
 ## Key Functionalities
